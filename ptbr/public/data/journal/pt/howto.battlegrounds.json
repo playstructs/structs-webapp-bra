@@ -1,0 +1,48 @@
+{
+  "id": "howto.battlegrounds",
+  "title": "Campos de Batalha",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cada Mapa Planetário tem dois ou mais **Campos de Batalha**. São eles:"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/land.png",
+      "width": 24,
+      "text": "**Terra**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/water.png",
+      "width": 24,
+      "text": "**Água**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/air.png",
+      "width": 24,
+      "text": "**Ar**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/space.png",
+      "width": 24,
+      "text": "**Espaço**"
+    },
+    {
+      "type": "p",
+      "text": "Cada Estrutura só pode ser implantada em certos Campos de Batalha. Por exemplo, um Tanque só pode ser implantado em Terra."
+    },
+    {
+      "type": "p",
+      "text": "As habilidades ofensivas das Estruturas só podem mirar certos Campos de Batalha. Por exemplo, o Míssil RPTR do Lançador SAM só mira Ar e Espaço. Analise suas Estruturas e as habilidades delas para entender como os Campos de Batalha afetam suas capacidades."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/battlegroundexample.png",
+      "width": 128,
+      "text": "[[Exemplo:]] O Bombardeiro Furtivo é uma unidade de **Ar** que pode mirar Estruturas em **Terra** e na **Água**. Ele é vulnerável a Estruturas capazes de atacar unidades de **Ar**."
+    }
+  ]
+}

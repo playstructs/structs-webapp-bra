@@ -1,0 +1,21 @@
+{
+  "seq.arrival.1": "Salto FTL concluído. A Frota chegou a {planet}.",
+  "seq.arrival.2": "Estabelecendo conexão de retransmissão...",
+  "seq.arrival.3": "**Alerta:** Chamada Prioritária",
+  "seq.arrival.4": "As varreduras mostram que {planet} tem jazidas de Minério Alfa prontas para extração. Você precisará estabelecer uma **Base Alfa**.",
+  "seq.arrival.5": "Sua Nave de Comando já está em posição. Com ela, você pode implantar Estruturas no planeta.",
+  "seq.arrival.6": "Implante [[Estruturas Planetárias]] para coletar recursos e reforçar suas defesas.",
+  "seq.arrival.7": "Implante [[Estruturas de Frota]] para defender sua base ou fazer incursões contra inimigos.",
+  "seq.intro.1": "**Aviso:** Devido a um aumento recente nas violações de contrato, todos os integrantes da VitalityDAO devem concluir uma [[Avaliação de Desempenho]] obrigatória.",
+  "seq.intro.2": "A avaliação é uma oportunidade empolgante de demonstrar seu valor contínuo para a VitalityDAO cumprindo **Objetivos de Desempenho**.",
+  "seq.journal-intro.1": "Você desbloqueou novas entradas no **Diário**. O Diário pode ser acessado pelo Menu Principal.",
+  "seq.journal-intro.2": "Para acessar o **Menu Principal**, selecione seu Retrato.",
+  "briefing.planetary-beacon.title": "Sinalizador Planetário",
+  "briefing.planetary-beacon.text": "Permite implantar Estruturas Planetárias.",
+  "briefing.alpha-base": "Base Alfa",
+  "briefing.sn-corporation": "VitalityDAO",
+  "briefing.battleground.space": "Espaço",
+  "briefing.battleground.air": "Ar",
+  "briefing.battleground.land": "Terra",
+  "briefing.battleground.water": "Água"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "howto.raids-defense",
+  "title": "Incursões: Defesa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Refinar Minério Alfa em Matéria Alfa utilizável é um processo demorado, durante o qual você precisa defender sua Base Alfa e as Reservas de Minério dela."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "Durante uma **Incursão**, uma Nave de Comando inimiga invade sua Base Alfa com a Frota dela."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-32.png",
+      "width": 32,
+      "text": "Jogadores inimigos podem iniciar Incursões contra sua Base Alfa a qualquer momento. Garanta que suas Estruturas mais importantes estejam **Defendidas**."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "Todo **Minério Alfa** do seu inventário fica vulnerável aos Invasores. Refine o Minério para protegê-lo das Incursões."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/shield-health.png",
+      "width": 36,
+      "text": "Para roubar seu Minério, o inimigo precisa abrir uma **Ruptura** nas suas **Defesas Planetárias**."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/skull-small.png",
+      "width": 32,
+      "text": "Destrua a Nave de Comando inimiga para **derrotar** os Invasores e forçá-los a recuar."
+    },
+    {
+      "type": "p",
+      "text": "Durante uma incursão, seu Minério fica protegido pela sua **Nave de Comando** e pelas suas **Defesas Planetárias**. Defenda sua Nave de Comando! O inimigo só consegue romper suas Defesas Planetárias se não houver uma Nave de Comando em posição."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-secure.png",
+      "width": 72,
+      "text": "Enquanto sua Nave de Comando estiver em posição, suas Defesas Planetárias ficam Seguras e não podem ser rompidas."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/breach-underway.png",
+      "width": 72,
+      "text": "Se sua Nave de Comando estiver em missão, suas Defesas ficam Vulneráveis."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-vulnerable.png",
+      "width": 72,
+      "text": "Se sua Nave de Comando for destruída, a Ruptura inimiga começa automaticamente. Quando a contagem chegar a zero, seu Minério será roubado!"
+    }
+  ]
+}

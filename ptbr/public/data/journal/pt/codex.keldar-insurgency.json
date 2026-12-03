@@ -1,0 +1,22 @@
+{
+  "id": "codex.keldar-insurgency",
+  "title": "A insurgência de Keldar",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A Rede de Retransmissão Alfa, com sua capacidade de distribuir energia por vastas distâncias interestelares, torna possível fundar colônias em sistemas sem jazidas naturais de Alfa. Esses chamados sistemas-clientes firmam contratos com facções que possuem reatores de Matéria Alfa para receber energia pela Rede de Relés."
+    },
+    {
+      "type": "p",
+      "text": "Em 4021, Keldar, um pequeno sistema-cliente, travava uma longa disputa com sua fornecedora de energia, a Mutron Systems, a quem acusava de aumentar as tarifas de forma abusiva. Sem conseguir romper um contrato de serviço que já durava décadas, elementos extremistas de Keldar ameaçaram interromper a Rede de Retransmissão Alfa destruindo nós próximos da rede caso o Conselho da Estrela Alfa não interviesse. No entanto, a ameaça sem precedentes só serviu para minar o apoio público à posição keldariana, apesar de as autoridades de Keldar insistirem que nenhum ataque desse tipo seria permitido."
+    },
+    {
+      "type": "p",
+      "text": "Quando o Conselho manteve o contrato da Mutron, os insurgentes de Keldar cumpriram a ameaça. A interrupção da Rede de Relés causou apagões prolongados em vários sistemas maiores, provocando caos econômico e perda de vidas."
+    },
+    {
+      "type": "p",
+      "text": "As consequências políticas e econômicas do incidente de Keldar continuam a reverberar por todo o espaço do CEA. Grandes potências e fornecedores de energia temem em silêncio um levante dos mundos menos abastados, enquanto esses sistemas-clientes sentem uma pressão cada vez maior para garantir suas próprias reservas de Alfa. Relatórios do CEA apontam um aumento da atividade pirata, e comentaristas da rede especulam que a sociedade galáctica está entrando em uma nova era de instabilidade generalizada."
+    }
+  ]
+}

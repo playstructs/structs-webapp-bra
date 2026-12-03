@@ -1,0 +1,14 @@
+{
+  "id": "codex.br-9-breakaway-tank",
+  "title": "Tanque BR-9 Breakaway",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Tanque BR-9 é a espinha dorsal das operações de combate e defesa terrestres na fronteira Alfa. Protegido por camadas de blindagem ablativa, o BR-9 aguenta muito mais castigo do que outras Estruturas de combate antes de ficar inoperante. Isso o torna ideal para operações de combate na linha de frente, bem como para posturas mais defensivas."
+    },
+    {
+      "type": "p",
+      "text": "Batizado de “Breakaway” por publicitários entusiasmados, em homenagem à sua característica blindagem ablativa, o BR-9 também ganhou dos comandantes de frota o apelido de “a cebola”, já que, segundo eles, os inimigos são obrigados a chorar enquanto tentam descascar as camadas."
+    }
+  ]
+}

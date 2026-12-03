@@ -1,0 +1,18 @@
+{
+  "id": "codex.ob-6-observer-jamming-satellite",
+  "title": "Satélite de Interferência OB-6 Observer",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Satélite de Defesa Orbital OB-6 “Observer” (conhecido informalmente como “satélite de interferência”) é um sistema defensivo de guerra eletrônica projetado para neutralizar munições “Inteligentes” inimigas."
+    },
+    {
+      "type": "p",
+      "text": "O Observer aplica os mesmos princípios dos Pacotes de Guerra Eletrônica às vezes encontrados em Estruturas de combate, mas em escala planetária. Combinando diversas contramedidas eletrônicas, o OB-6 consegue atingir os sistemas eletrônicos das armas “Inteligentes” em todo um planeta disputado para desativá-las ou destruí-las."
+    },
+    {
+      "type": "p",
+      "text": "Os Satélites OB-6, como muitas Estruturas planetárias, costumam ser deixados em mundos já esgotados de Alfa para serem reaproveitados pelos colonos. Isso levou alguns teóricos da conspiração a afirmar que esses satélites estão sendo usados para espionar as populações das colônias com algum propósito desconhecido."
+    }
+  ]
+}

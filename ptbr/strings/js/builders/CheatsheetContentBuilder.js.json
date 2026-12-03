@@ -21,8 +21,8 @@
   "'Refinery Active'": "'Refinaria Ativa'",
   "<div>${oreRefining} Ore refining.</div>": "<div>Minério em refino: ${oreRefining}</div>",
   "'Power Generation'": "'Potência Gerada'",
-  "Alpha Matter: ${dataset.fuel}<br>": "Matéria Alfa: ${dataset.fuel}<br>",
-  "Power Generation: ${this.numberFormatter.format(dataset.energy)}": "Potência gerada: ${this.numberFormatter.format(dataset.energy)}",
+  "Alpha Matter: ${grams}<br>": "Matéria Alfa: ${grams}<br>",
+  "Power Generation: ${watts}": "Potência gerada: ${watts}",
   "CMD Ship on station.<br>": "Nave de Comando em posição.<br>",
   "Planetary Defenses are secured.": "As Defesas Planetárias estão seguras.",
   "<div>Projected Breach Time:</div>": "<div>Tempo Previsto para Ruptura:</div>",
@@ -60,9 +60,9 @@
   "`Blocks incoming damage and counter-attacks on behalf of another Struct.`": "`Bloqueia dano recebido e contra-ataques no lugar de outra Estrutura.`",
   "`Insufficient Energy. Deactivate Structs to reduce Energy draw.${this.energySupplyDetailHTML()}`": "`Energia insuficiente. Desative Estruturas para reduzir o consumo de Energia.${this.energySupplyDetailHTML()}`",
   "`Energy Supply normal.${this.energySupplyDetailHTML()}`": "`Fornecimento de Energia normal.${this.energySupplyDetailHTML()}`",
-  "? `${this.numberFormatter.formatGrouped(headroom)} available.`": "? `${this.numberFormatter.formatGrouped(headroom)} disponíveis.`",
-  ": `${this.numberFormatter.formatGrouped(-headroom)} over.`;": ": `${this.numberFormatter.formatGrouped(-headroom)} acima da capacidade.`;",
-  "return `<br>Using ${this.numberFormatter.formatGrouped(load)} of ${this.numberFormatter.formatGrouped(capacity)} Energy. ${balance}`;": "return `<br>Consumo: ${this.numberFormatter.formatGrouped(load)} de ${this.numberFormatter.formatGrouped(capacity)} de Energia. ${balance}`;",
+  "? `${watts(headroom)} available.`": "? `${watts(headroom)} disponíveis.`",
+  ": `${watts(-headroom)} over.`;": ": `${watts(-headroom)} acima da capacidade.`;",
+  "return `<br>Using ${watts(load)} of ${watts(capacity)} Energy. ${balance}`;": "return `<br>Consumo: ${watts(load)} de ${watts(capacity)} de Energia. ${balance}`;",
   "$keep": [
     "kW"
   ]

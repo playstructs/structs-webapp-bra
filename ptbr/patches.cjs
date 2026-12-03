@@ -50,6 +50,14 @@ module.exports = {
       + '    const guildId = this.gameState.thisGuild.id;',
     ],
   ],
+  // The Performance Review, ticker and Journal look their words up by key
+  // (js/i18n/Copy.js). Portuguese is ptbr/copy/, through the runtime, and it is the
+  // page's language whatever the browser's: the Journal reads
+  // /data/journal/pt/ (ptbr/public/data/journal/pt/).
+  'js/i18n/Copy.js': [
+    ['  en: {...enUi, ...enObjectives, ...enSequences},\n};', '  en: {...enUi, ...enObjectives, ...enSequences},\n  pt: __ptbr.copy,\n};'],
+    ["const language = (globalThis.navigator?.language ?? 'en').slice(0, 2).toLowerCase();", "const language = 'pt';"],
+  ],
   'js/telemetry/OnboardingTelemetry.js': [
     // Onboarding and tutorial runs are reported under this interface's own
     // name. Guilds take a slug here (RegexPattern::SLUG), which allows the dot.

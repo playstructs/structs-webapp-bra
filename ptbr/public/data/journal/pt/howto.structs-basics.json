@@ -1,0 +1,37 @@
+{
+  "id": "howto.structs-basics",
+  "title": "Noções básicas de Structs",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Structs é um jogo de estratégia espacial. Você comanda as Estruturas, uma raça de máquinas avançadas, em uma missão para obter Matéria Alfa, o combustível da civilização galáctica."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "Viaje de mundo em mundo, estabelecendo Bases Alfa para coletar Minério Alfa."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-32.png",
+      "width": 32,
+      "text": "Monte um exército de Estruturas para defender sua Base Alfa dos Invasores em batalhas entre jogadores."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/attacker-32.png",
+      "width": 32,
+      "text": "Lance Incursões contra jogadores inimigos para roubar o Minério Alfa deles."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "Refine o Minério em Matéria Alfa e use-a para abastecer seus exércitos e o crescimento da sua Guilda, infundindo-a no Reator da Guilda."
+    }
+  ]
+}

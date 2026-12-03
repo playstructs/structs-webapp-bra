@@ -1,7 +1,8 @@
 {
   "'FLEET',": "'FROTA',",
   "'GUILD',": "'GUILDA',",
-  "'ACCOUNT',": "'CONTA',",
+  "'JOURNAL',": "'DIÁRIO',",
+  "'Settings'": "'Configurações'",
   "'Structs'": "'Estruturas'",
   "Member Roster": "Lista de Membros"
 }

@@ -1,0 +1,18 @@
+{
+  "id": "codex.structs-sentience",
+  "title": "Senciência",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Primeiro Contato com o Conglomerado Structs coincidiu com o desastroso Incidente de Mineração de Hoag, em que bilhões de vidas se perderam. Essa catástrofe foi vista como a gota d’água em uma longa série de desastres relacionados ao Alfa, levando a exigências de normas de mineração mais rígidas. Com os governos lutando para obter Matéria Alfa com segurança e uma guerra civil iminente, o Conselho da Estrela Alfa aproveitou a oportunidade criada pela descoberta do Conglomerado e de sua tecnologia sofisticada."
+    },
+    {
+      "type": "p",
+      "text": "O Conselho logo redigiu uma legislação que proibia colônias habitadas em mundos com Minério Alfa bruto. Ao mesmo tempo, enquanto o Conglomerado Structs era rapidamente incorporado ao Conselho da Estrela Alfa, o Conselho deliberadamente não reconheceu que as máquinas fossem elas próprias sencientes. Isso permitiu que as Estruturas continuassem suas operações de mineração apesar da nova legislação. As reformas transformaram a economia do Alfa, e as raças da galáxia logo se tornaram clientes de várias facções das Estruturas — os únicos seres inteligentes legalmente autorizados a operar diretamente em mundos Alfa."
+    },
+    {
+      "type": "p",
+      "text": "Embora a questão da senciência das Estruturas continue sendo alvo de debates acalorados em toda a civilização galáctica, o Conglomerado e suas facções-membro mantêm, sem exceção, silêncio sobre o assunto."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "codex.kinetic-shields",
+  "title": "Escudos Cinéticos",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Escudos Cinéticos são barreiras energéticas projetadas para proteger Estruturas, absorvendo o impacto da munição inimiga."
+    },
+    {
+      "type": "p",
+      "text": "Embora suporte impactos cinéticos excepcionais, a tecnologia tem várias ressalvas. As barreiras precisam ser baixadas para que uma Estrutura lance seus próprios ataques, o que a deixa vulnerável a represálias. Além disso, como o funcionamento contínuo gera um calor perigoso, o Escudo Cinético só pode ser ativado brevemente, sob demanda, quando se detecta fogo inimigo, o que aumenta o risco de que algum projétil passe."
+    },
+    {
+      "type": "p",
+      "text": "Há ainda outro porém: embora um Escudo Cinético seja tecnicamente capaz de deter qualquer tipo de armamento de alta velocidade, os pacotes de armas “Inteligentes” modernos costumam incluir contramedidas projetadas especificamente para perfurar essas barreiras. Na prática, isso torna a tecnologia ineficaz contra armas “Inteligentes”."
+    }
+  ]
+}

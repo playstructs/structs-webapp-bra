@@ -1,0 +1,18 @@
+{
+  "id": "codex.alpha-mining-and-colonization",
+  "title": "Mineração de Alfa e colonização",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "No início da história do Conselho da Estrela Alfa, considerava-se boa prática isolar as operações de mineração de Alfa dos mundos coloniais civis, e várias grandes potências chegaram a propor leis que proibiam essas operações em mundos com grandes centros civis. Lobistas corporativos argumentaram que tais regulamentações seriam onerosas demais e atrofiariam o crescimento econômico, e apresentaram um argumento de “bom senso”: qualquer mundo estável o bastante para uma colônia seria estável o bastante para a mineração. Ao longo de várias décadas, as corporações conseguiram minar gradualmente o apoio público a essas reformas."
+    },
+    {
+      "type": "p",
+      "text": "O desastroso acidente de mineração de Hoag acabou impulsionando a exigência de mais proteção para as colônias. Como resultado, tornou-se ilegal que seres sencientes ocupem qualquer mundo que contenha Minério Alfa bruto."
+    },
+    {
+      "type": "p",
+      "text": "Na economia galáctica moderna, é comum que Estruturas conduzam operações de mineração e refino em mundos com depósitos de Alfa conhecidos, e muitas facções de Estruturas são contratadas para explorar mundos recém-descobertos dentro das fronteiras de outras espécies do Conselho. Depois que todo o Alfa de um mundo é refinado ou removido de outra forma, o planeta é considerado seguro para habitação — o que torna a extração de Alfa uma etapa indispensável de qualquer esforço de terraformação e colonização."
+    }
+  ]
+}

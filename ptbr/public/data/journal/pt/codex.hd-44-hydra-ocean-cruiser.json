@@ -1,0 +1,18 @@
+{
+  "id": "codex.hd-44-hydra-ocean-cruiser",
+  "title": "Cruzador Oceânico HD-44 Hydra",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Cruzador HD-44 “Hydra” é uma nave de guerra pesadamente armada, projetada para operações de combate em mundos oceânicos."
+    },
+    {
+      "type": "p",
+      "text": "Considerado o irmão atmosférico do Encouraçado CT-C, o Hydra foi projetado como uma potência de defesa planetária, capaz de responder a uma infinidade de possíveis táticas inimigas em todo um mundo."
+    },
+    {
+      "type": "p",
+      "text": "Para isso, o Cruzador HD-44 conta com um conjunto de Mísseis de Bombardeio Planetário PBM-17, capazes de atingir tropas inimigas em terra e no mar. Além disso, o Hydra vem equipado com Canhões Balísticos Antiaéreos Modelo 7 para dissuadir bombardeios inimigos e com um Conjunto de Guerra Eletrônica para neutralizar armamentos “Inteligentes” inimigos."
+    }
+  ]
+}

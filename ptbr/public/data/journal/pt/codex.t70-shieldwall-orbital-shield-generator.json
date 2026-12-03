@@ -1,0 +1,18 @@
+{
+  "id": "codex.t70-shieldwall-orbital-shield-generator",
+  "title": "Gerador de Escudo Orbital T70 Shieldwall",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Gerador de Escudo Orbital T70 “Shieldwall” é uma Estrutura de defesa planetária desenvolvida para dissuadir invasores no espaço de fronteira. O Shieldwall cria barreiras defensivas ao redor das instalações planetárias de armazenamento de Minério, dificultando a extração para os aspirantes a pirata."
+    },
+    {
+      "type": "p",
+      "text": "Vale notar que o Shieldwall não é protegido pelo próprio escudo defensivo: ele projeta as barreiras para pontos remotos da superfície do planeta. Isso se deve aos níveis perigosos de calor residual gerados pelo processo de geração do escudo. Se o próprio T70 ficasse envolto na barreira protetora, o calor não teria por onde escapar durante a operação — e acabaria chegando a níveis catastróficos."
+    },
+    {
+      "type": "p",
+      "text": "Embora esse funcionamento seja descrito em detalhes na documentação do produto, comentaristas da rede cronicamente mal informados criticam isso como um “bug óbvio” que passou despercebido por “desenvolvedores preguiçosos”."
+    }
+  ]
+}

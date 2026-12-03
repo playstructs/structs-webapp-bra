@@ -1,0 +1,18 @@
+{
+  "id": "codex.lg-5-longshot-sam-launcher",
+  "title": "Lançador SAM LG-5 Longshot",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Lançador de Mísseis Multialvo LG-5, apelidado de “Longshot”, é uma plataforma móvel de mísseis criada em resposta aos bombardeios piratas, que se intensificaram após o lançamento do popular Tanque BR-9 “Breakaway”."
+    },
+    {
+      "type": "p",
+      "text": "O Longshot foi desenvolvido com quatro pernas enormes que lhe permitem atravessar o terreno imprevisível de mundos inexplorados, de onde consegue lançar seus Mísseis Guiados RPTR contra alvos tanto aéreos quanto espaciais."
+    },
+    {
+      "type": "p",
+      "text": "Especialistas de sofá em fóruns da rede criticam o projeto do Lançador Longshot, questionando por que uma plataforma de mísseis de longo alcance precisa de um sistema de mobilidade tão caro."
+    }
+  ]
+}

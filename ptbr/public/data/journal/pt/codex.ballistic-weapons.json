@@ -1,0 +1,18 @@
+{
+  "id": "codex.ballistic-weapons",
+  "title": "Armas Balísticas",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "As Armas Balísticas usam aceleradores de massa para disparar projéteis de metal contra os alvos; os aceleradores modernos atingem velocidades incríveis e, consequentemente, impactos devastadores."
+    },
+    {
+      "type": "p",
+      "text": "Em combates em superfície, o armamento balístico continua limitado por questões práticas, como a gravidade, a atmosfera e a capacidade de suportar o recuo. Já no combate espacial, naves de grande porte como o Encouraçado CT-C “Cataclysm” suportam uma quantidade incrível de recuo, o que permite acelerar os projéteis a uma fração significativa da velocidade da luz, enquanto a ausência de gravidade permite que eles percorram com precisão distâncias imensas."
+    },
+    {
+      "type": "p",
+      "text": "A eficácia das armas de aceleração de massa na guerra espacial depende em grande parte da manobrabilidade da nave inimiga em comparação com o tempo de voo dos projéteis. Por isso, as naves militares costumam combinar um arsenal de munições balísticas e munições “Inteligentes” autoguiadas, o que lhes permite adaptar-se às exigências do campo de batalha."
+    }
+  ]
+}

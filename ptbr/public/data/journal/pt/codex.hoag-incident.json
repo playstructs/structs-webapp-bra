@@ -1,0 +1,30 @@
+{
+  "id": "codex.hoag-incident",
+  "title": "O incidente de Hoag",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Em 2098, grandes depósitos de Minério Alfa foram detectados no sistema Hoag por uma sonda de espaço profundo. Após um intenso debate sobre os direitos de mineração, estabeleceu-se uma operação conjunta entre espécies, liderada pelo conselho. Nos trinta anos seguintes, o sistema Hoag passou de posto industrial de mineração a um próspero centro comercial, com colônias estabelecidas em cada um dos quatro mundos do sistema."
+    },
+    {
+      "type": "p",
+      "text": "Em 3029, uma ejeção de massa coronal da estrela Hoag varreu o sistema. Embora as normas do CEA exijam sistemas de segurança redundantes para proteger contra os efeitos de tempestades solares, a Alpha Service Standard, corporação contratada para operar as instalações de mineração em Hoag, havia contornado essas normas para cortar custos."
+    },
+    {
+      "type": "p",
+      "text": "Os apagões e as falhas tecnológicas resultantes causaram transtornos generalizados em todo o sistema. Enquanto os técnicos da corporação corriam para restabelecer as operações, um laser de corte em Hoag-2 foi reiniciado de forma incorreta. O laser, mal calibrado, cortou um depósito de Minério Alfa instável, abrindo uma enorme fenda Alfa."
+    },
+    {
+      "type": "p",
+      "text": "A fenda partiu Hoag-2 ao meio instantaneamente, espalhando mais Minério pelo espaço e provocando novas fendas. Enquanto campos de distorção sobrepostos se propagavam pelo sistema, Hoag-1 e Hoag-3 foram tragados por um poço de espaço rapidamente comprimido e colidiram. Hoag-4 sofreu uma súbita expansão do espaço, seguida de uma contração, e foi violentamente despedaçado."
+    },
+    {
+      "type": "p",
+      "text": "O saldo final foi de dois bilhões de vidas extintas, entre várias espécies do conselho. Os únicos sobreviventes conhecidos foram o CEO da ASS, Ero Moruk, e a tripulação de seu iate corporativo, que haviam evacuado o sistema nas horas entre a detecção do evento solar e seu impacto inicial."
+    },
+    {
+      "type": "p",
+      "text": "A indignação pública após o incidente de Hoag levou à criação de inúmeras regulamentações. Embora três décadas tenham se passado até que formas de vida sencientes fossem finalmente proibidas nos mundos semeados de Alfa, a maioria dos historiadores aponta a destruição de Hoag como o fator mais importante para a reforma final da mineração de Matéria Alfa no espaço do CEA."
+    }
+  ]
+}

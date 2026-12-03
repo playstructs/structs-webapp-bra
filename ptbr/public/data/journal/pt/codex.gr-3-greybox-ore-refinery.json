@@ -1,0 +1,18 @@
+{
+  "id": "codex.gr-3-greybox-ore-refinery",
+  "title": "Refinaria de Minério GR-3 Greybox",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A Estrutura de Refino de Alfa GR-3, comercializada por seus fabricantes como “Greybox”, é a Estrutura irmã do Extrator LS-0."
+    },
+    {
+      "type": "p",
+      "text": "Após a extração, o Minério Alfa bruto é transferido para a Greybox para processamento. O refino envolve inúmeros riscos, e as Refinarias GR-3 são projetadas para isolar o processo de fatores externos, como as condições planetárias ou, em casos extremos, o fogo de invasores."
+    },
+    {
+      "type": "p",
+      "text": "Infelizmente, a natureza volátil do Minério Alfa e o processo de refino, complexo e delicado, impedem que a GR-3 abrigue qualquer armamento defensivo. Os primeiros clientes do Conglomerado Structs aprenderam rapidamente que essas instalações são facilmente invadidas na ausência de outras Estruturas defensivas."
+    }
+  ]
+}

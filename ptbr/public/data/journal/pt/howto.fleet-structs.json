@@ -1,0 +1,24 @@
+{
+  "id": "howto.fleet-structs",
+  "title": "Estruturas de Frota",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/tank-icon.png",
+      "width": 32,
+      "text": "**Estruturas de Frota** são máquinas de combate, como Tanques e Encouraçados, que formam sua Frota."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/fleet.png",
+      "width": 36,
+      "text": "Estruturas de Frota podem ser implantadas em **Quadrantes de Frota**. Selecione um Quadrante para ver quais Estruturas podem ser implantadas nele."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "Quando sua **Nave de Comando** deixa um planeta ou parte em uma Incursão, sua Frota vai junto. As Estruturas Planetárias ficam para trás."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "howto.counter-attacks",
+  "title": "Contra-ataques",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muitas Estruturas podem responder a ataques inimigos com um **Contra-ataque**."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/counter-indicator.png",
+      "width": 48,
+      "text": "Uma Estrutura com a habilidade Contra-ataque tenta **Contra-atacar** automaticamente quando é alvo de um inimigo."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/land-30.png",
+      "width": 36,
+      "text": "Os Contra-ataques só podem mirar certos **Campos de Batalha**. Analise as habilidades de uma Estrutura para entender contra quais Campos de Batalha ela pode lançar Contra-ataques."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-block.png",
+      "width": 48,
+      "text": "Defensores **não podem Bloquear** o dano de Contra-ataques. O dano de um Contra-ataque sempre atinge a Estrutura que o provocou."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defender-counter.png",
+      "width": 48,
+      "text": "**Defensores** lançam Contra-ataques, quando podem, em nome das Estruturas que estão defendendo."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/adv.-counterattack.png",
+      "width": 36,
+      "text": "Algumas Estruturas têm habilidades de Contra-ataque especializadas, como o **Contra-ataque Av.** Analise as habilidades de cada Estrutura para entender suas capacidades."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/counter-example.png",
+      "width": 128,
+      "text": "[[Exemplo:]] Um Lançador SAM inimigo ataca o Bombardeiro Furtivo do jogador, que tem a habilidade Contra-ataque. Em resposta, o Bombardeiro Furtivo do jogador lança automaticamente um Contra-ataque e acerta o Lançador SAM inimigo, causando 1 de dano."
+    }
+  ]
+}

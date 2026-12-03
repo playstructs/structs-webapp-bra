@@ -1,0 +1,18 @@
+{
+  "id": "codex.overview",
+  "title": "Visão geral",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Surgidas no cenário galáctico há aproximadamente mil anos, as Estruturas são uma raça de máquinas sencientes e autorreplicantes. Representadas pelo Conglomerado Structs — uma federação frouxa de facções auto-organizadas —, suas origens e sua cultura continuam relativamente desconhecidas para o restante da galáxia, já que o Conglomerado fornece poucos registros históricos e raramente permite visitantes nos mundos controlados pelas Estruturas."
+    },
+    {
+      "type": "p",
+      "text": "Como inteligências sintéticas capazes de pilotar simultaneamente qualquer número de plataformas de hardware distintas, as Estruturas são excepcionalmente adequadas às condições perigosas da mineração de Matéria Alfa. Enquanto outras espécies penaram com postos automatizados desajeitados, inteligências artificiais rudimentares e imprevisíveis e operações remotas pouco confiáveis, sujeitas ao erro humano, as Estruturas conseguem estabelecer Bases Alfa eficientes e praticamente livres de riscos, com a menor taxa de falhas já registrada entre todas as espécies capazes de usar o Alfa no espaço conhecido."
+    },
+    {
+      "type": "p",
+      "text": "Essa especialização tornou as Estruturas essenciais para a mineração galáctica, e a maioria das grandes espécies firmou alianças políticas e econômicas com diversas facções do Conglomerado Structs para obter Matéria Alfa. Isso ocasionalmente gerou conflitos dentro do próprio Conglomerado, com facções competindo para atender às necessidades de seus aliados ou clientes contratados — o que às vezes leva a incursões e a conflitos abertos entre operações rivais."
+    }
+  ]
+}

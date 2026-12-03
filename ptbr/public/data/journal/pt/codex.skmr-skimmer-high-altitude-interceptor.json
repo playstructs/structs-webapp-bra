@@ -1,0 +1,18 @@
+{
+  "id": "codex.skmr-skimmer-high-altitude-interceptor",
+  "title": "Interceptador de Alta Altitude SKMR Skimmer",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Interceptador de Alta Altitude SKMR, apelidado de “Skimmer”, é uma Estrutura de combate atmosférico de resposta rápida."
+    },
+    {
+      "type": "p",
+      "text": "O Interceptador foi projetado para se deslocar rapidamente até zonas de combate e neutralizar Estruturas de ataque aéreas e espaciais com uma dotação de Mísseis Ar-Espaço RPTR. Como a maioria das Estruturas de combate atmosférico modernas, o SKMR foi feito para suportar pressões atmosféricas consideráveis, que destruiriam ou inutilizariam muitas unidades espaciais, o que lhe permite atingir alvos inimigos no espaço a partir de uma posição privilegiada."
+    },
+    {
+      "type": "p",
+      "text": "Nos últimos anos, um número crescente de Interceptadores foi derrubado por railguns balísticas de alta precisão. Em resposta, os Skimmers agora recebem Escudos Cinéticos para deter esses ataques."
+    }
+  ]
+}

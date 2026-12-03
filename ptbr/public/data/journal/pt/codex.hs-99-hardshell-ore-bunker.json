@@ -1,0 +1,18 @@
+{
+  "id": "codex.hs-99-hardshell-ore-bunker",
+  "title": "Bunker de Minério HS-99 Hardshell",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Bunker Subterrâneo de Defesa de Minério HS-99 é uma Estrutura de proteção criada em resposta à escalada das atividades piratas no espaço do CEA."
+    },
+    {
+      "type": "p",
+      "text": "Comercializado como “Hardshell”, o HS-99 é um bunker subterrâneo blindado para o armazenamento de Minério Alfa bruto. Gerenciada por uma inteligência de Estrutura embarcada, essa instalação controla cuidadosamente as condições internas e reage a fatores externos para garantir que o Minério volátil permaneça intacto, mesmo em situações de combate."
+    },
+    {
+      "type": "p",
+      "text": "O HS-99 conta com um sistema ferroviário subterrâneo que o conecta ao Extrator LS-0 e à Refinaria Alfa GR-3. Isso permite transferir o Minério por todo o sistema para armazenamento e refino sem expô-lo a riscos externos nem a roubos durante o transporte."
+    }
+  ]
+}

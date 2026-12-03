@@ -1,0 +1,18 @@
+{
+  "id": "codex.alpha-matter",
+  "title": "Matéria Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A Matéria Alfa é uma substância rara e altamente energética que constitui a base da civilização galáctica moderna. Suas propriedades únicas mostraram-se fundamentais para o surgimento e o crescimento das sociedades interestelares, tornando o Alfa o recurso mais essencial da Via Láctea."
+    },
+    {
+      "type": "p",
+      "text": "As primeiras espécies a viajar pelo espaço descobriram que a Matéria Alfa tem a capacidade única de gerar distorções localizadas no espaço-tempo. Quando usado em um sistema de propulsão FTL, o Alfa devidamente refinado cria o Envoltório de Distorção Espacial (EDE), que curva o espaço-tempo ao redor da nave e permite viajar a muitas vezes a velocidade da luz — sem sofrer os efeitos relativísticos impostos aos sistemas de propulsão tradicionais à medida que se aproximam da velocidade da luz."
+    },
+    {
+      "type": "p",
+      "text": "Além disso, os cientistas logo descobriram que o Campo de Distorção Espacial (CDE) gerado pela Matéria Alfa podia ser aproveitado para gerar energia, superando em muito outras soluções energéticas. Essa descoberta acabaria permitindo a rápida colonização de mundos recém-descobertos, já que até uma pequena quantidade de Matéria Alfa é capaz de abastecer uma civilização em escala planetária."
+    }
+  ]
+}

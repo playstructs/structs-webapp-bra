@@ -1,0 +1,62 @@
+{
+  "id": "howto.raids-offense",
+  "title": "Incursões: Ataque",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Você pode lançar uma Incursão a qualquer momento pelo Menu da Frota. Use as Incursões para roubar Minério Alfa de jogadores inimigos."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/fleet.png",
+      "width": 36,
+      "text": "Durante uma Incursão, sua Frota viaja até um planeta inimigo e deixa sua própria Base Alfa **sem defesa**."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-ore.png",
+      "width": 36,
+      "text": "Todo **Minério Alfa** no inventário inimigo fica vulnerável a Incursões."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cmd-icon.png",
+      "width": 32,
+      "text": "Defenda sua **Nave de Comando**. Se ela for destruída, você perde a batalha e recua de mãos vazias."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-shield-health.png",
+      "width": 36,
+      "text": "Destrua a Nave de Comando inimiga para começar uma **Ruptura** nas **Defesas Planetárias** do inimigo. Quando a contagem chegar a zero, você vence a batalha e fica com o Minério inimigo."
+    },
+    {
+      "type": "p",
+      "text": "Durante uma incursão, o Minério inimigo fica protegido pela **Nave de Comando** e pelas **Defesas Planetárias** do inimigo. Destrua a Nave de Comando inimiga! As Defesas Planetárias só podem ser rompidas quando não há uma Nave de Comando em posição."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-secure.png",
+      "width": 72,
+      "text": "Enquanto a Nave de Comando inimiga estiver em posição, as Defesas Planetárias do inimigo ficam Seguras e não podem ser rompidas."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-vulnerable.png",
+      "width": 72,
+      "text": "Se a Nave de Comando inimiga estiver em missão ou for destruída, as defesas do inimigo ficam **vulneráveis**."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/enemy-breach.png",
+      "width": 72,
+      "text": "Quando as defesas inimigas estiverem vulneráveis, suas forças começam uma Ruptura automaticamente. Quando a contagem chegar a zero, você rouba o Minério inimigo!"
+    }
+  ]
+}

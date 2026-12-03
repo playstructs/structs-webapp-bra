@@ -1,0 +1,22 @@
+{
+  "id": "codex.rt-4-rolling-thunder-stealth-bomber",
+  "title": "Bombardeiro Furtivo RT-4 Rolling Thunder",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Bombardeiro Furtivo RT-4 “Rolling Thunder” é uma Estrutura especializada em bombardeio atmosférico."
+    },
+    {
+      "type": "p",
+      "text": "Nos primeiros anos das operações de mineração lideradas pelas Estruturas, as guildas piratas que usavam equipamento militar convencional costumavam ser repelidas antes de chegar à superfície, o que poupava os comandantes das frotas defensoras de recorrer a bombardeios planetários."
+    },
+    {
+      "type": "p",
+      "text": "Mais recentemente, incursões realizadas por Estruturas, talvez como forma de espionagem corporativa ou política, tornaram-se cada vez mais comuns. Essa nova geração de invasores explorou as capacidades da Nave de Comando ST-21 para contornar as defesas orbitais e implantar rapidamente forças terrestres na superfície do planeta."
+    },
+    {
+      "type": "p",
+      "text": "Em resposta, o Bombardeiro RT-4 foi desenvolvido para bombardear forças inimigas em terra e no mar. Mais importante: quando seu propulsor furtivo de nova geração está ativado, o RT-4 consegue se retirar taticamente do combate, escapando da maioria dos sistemas de detecção de longo alcance."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "codex.structs-military",
+  "title": "Força militar",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Além de seu papel como a força de trabalho de fato da mineração na galáxia, as Estruturas também se tornaram uma força militar privada muito procurada. Com uma sólida reputação de honrar seus contratos, mesmo diante de conflitos internos, muitas espécies preferem contratar facções do Conglomerado Structs para realizar quaisquer operações defensivas ou militares — em vez de arriscar a vida de seus próprios cidadãos."
+    }
+  ]
+}

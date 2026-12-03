@@ -1,0 +1,26 @@
+{
+  "id": "codex.ct-c-cataclysm-battleship",
+  "title": "Encouraçado CT-C Cataclysm",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Encouraçado da classe CT-C “Cataclysm” é a maior e mais avançada Estrutura de combate fabricada atualmente pela Nave de Comando ST-21."
+    },
+    {
+      "type": "p",
+      "text": "O Cataclysm é o modelo mais recente de uma antiga linha de produtos das Estruturas. Por muitos anos, os mundos clientes consideraram uma nave de guerra pesadamente armada um gasto desnecessário para a maioria das colônias de mineração. No entanto, a escalada contínua das atividades piratas e os incidentes de espionagem resultaram em uma demanda crescente, ano após ano, pelo Cataclysm e seus antecessores."
+    },
+    {
+      "type": "p",
+      "text": "Com um Canhão Acelerador de Massa T70 “Skypiercer” como armamento primário, o Cataclysm consegue atingir com precisão unidades e acampamentos inimigos tanto na superfície quanto em órbita, o que o torna uma resposta eficaz a diversos cenários de batalha."
+    },
+    {
+      "type": "p",
+      "text": "Embora o bombardeio orbital de qualquer planeta que contenha depósitos de Minério Alfa seja considerado crime de guerra, invasores criminosos ainda empregam o Encouraçado CT-C em suas operações. Apesar de o CT-C ser mais do que capaz de lançar à superfície do planeta um projétil com força de impacto equivalente à de uma arma nuclear, a velocidade dos projéteis precisa ser bastante limitada nos bombardeios planetários, para evitar reações catastróficas de distorção espacial nos depósitos de Minério Alfa."
+    },
+    {
+      "type": "p",
+      "text": "Na defesa, o CT-C também conta com um sofisticado conjunto de guerra eletrônica, capaz de neutralizar muitos armamentos “inteligentes” populares."
+    }
+  ]
+}

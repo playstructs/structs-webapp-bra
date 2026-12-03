@@ -1,0 +1,38 @@
+{
+  "id": "howto.battery",
+  "title": "Bateria",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A **Bateria** alimenta as ações do jogador. A maioria das ações tem um **Custo de Bateria**. A Bateria recarrega automaticamente com o tempo."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/battery-level.png",
+      "width": 60,
+      "text": "O **Nível da Bateria** atual aparece na Barra de Ações. Cada barra da Bateria demora mais para carregar que a anterior."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/battery-empty.png",
+      "width": 60,
+      "text": "Sempre que você usa uma ação, **a Bateria inteira é gasta.** Planeje suas ações de acordo."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defensive-button.png",
+      "width": 44,
+      "text": "**Mantenha pressionados** Botões de Ação, Ícones de Habilidade ou outras ações para ver o Custo de Bateria mínimo de cada um."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/cheatsheet.png",
+      "width": 186,
+      "side": "right",
+      "text": "[[Exemplo:]] A habilidade Míssil RPTR do Lançador SAM exige um Nível de Bateria mínimo de 2. Ativá-la com a Bateria no Nível 3 gasta a barra inteira."
+    }
+  ]
+}

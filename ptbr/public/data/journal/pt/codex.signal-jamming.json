@@ -1,0 +1,18 @@
+{
+  "id": "codex.signal-jamming",
+  "title": "Interferência de Sinal",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Além das armas balísticas de aceleração de massa, as forças armadas modernas também empregam uma série de armamentos autopropulsados “Inteligentes”, capazes de se adaptar em pleno voo a alvos em movimento ou a outras condições do campo de batalha."
+    },
+    {
+      "type": "p",
+      "text": "Embora a tecnologia avançada incorporada a essas armas permita mirar as forças inimigas com mais confiabilidade, elas continuam vulneráveis a contramedidas eletrônicas."
+    },
+    {
+      "type": "p",
+      "text": "As Contramedidas Eletrônicas, termo genérico para os pacotes de equipamento defensivo projetados para neutralizar os sistemas eletrônicos desses armamentos, hoje são comuns. Conhecidos popularmente como “Interferência de Sinal”, esses pacotes usam diversas técnicas para detonar prematuramente ou desativar de outra forma as armas “Inteligentes”."
+    }
+  ]
+}

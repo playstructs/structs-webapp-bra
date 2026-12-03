@@ -10,14 +10,25 @@
 // __ptbr.recovery moves a recovered player of another guild into it (recovery.js),
 // and __ptbr.player makes a new player's account and saves its key (player.js).
 import terms from './terms.json';
+import copyUi from '../copy/ui.json';
+import copyObjectives from '../copy/objectives.json';
+import copySequences from '../copy/sequences.json';
 import {guild} from './guild.js';
 import {recovery} from './recovery.js';
 import {player} from './player.js';
 
 const lookup = new Map(Object.entries(terms));
+
+// __ptbr.copy: Portuguese for webapp's keyed copy (js/i18n/Copy.js: the Performance
+// Review, ticker and Journal), from ptbr/copy/, with the guild's words filled in.
+const copy = Object.freeze(Object.fromEntries(
+  Object.entries({...copyUi, ...copyObjectives, ...copySequences}).map(([key, text]) => [key, text]),
+));
 const reported = new Set();
 
 globalThis.__ptbr = Object.freeze({
+
+  copy,
 
   guild,
 

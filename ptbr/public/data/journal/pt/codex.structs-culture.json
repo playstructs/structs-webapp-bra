@@ -1,0 +1,18 @@
+{
+  "id": "codex.structs-culture",
+  "title": "Cultura",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "As informações sobre a cultura do Conglomerado Structs são limitadas, e as que existem são alvo de debates acalorados. Por causa da natureza heterogênea do Conglomerado — composto de muitas facções com pouca liderança centralizada aparente —, a comunicação com a espécie das Estruturas tem sido conduzida principalmente por meio de facções individuais, o que resultou em uma infinidade de relatos contraditórios das poucas delegações autorizadas a pisar em mundos do Conglomerado."
+    },
+    {
+      "type": "p",
+      "text": "Alguns descrevem o contato com uma sociedade uniforme e altamente organizada, relatando uma precisão de linha de montagem e pouca atividade supérflua — inteligências individuais trabalhando em conjunto como se regidas por uma vontade única. Outros relatam aglomerações urbanas caóticas, povoadas por máquinas de formas e funções radicalmente diversas."
+    },
+    {
+      "type": "p",
+      "text": "Esses relatos, uniformes apenas no fato de se contradizerem, parecem descrever uma espécie quase tão diversa quanto as várias raças do Conselho da Estrela Alfa, e alguns analistas sugerem que talvez as Estruturas não sejam de fato uma única espécie, mas um caldeirão de formas de vida sintéticas de muitas origens diferentes."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "codex.civilization-governance",
+  "title": "Civilização e governo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Conglomerado Structs é o governo unificado da civilização das Estruturas. Embora a relação exata entre suas partes não seja bem compreendida pelas raças do Conselho da Estrela Alfa, sabe-se que o Conglomerado é composto por centenas de facções-membro com interesses e prioridades próprios, que parecem atuar em grande parte sem interferência do órgão maior. Essas organizações podem ser consideradas análogas aos Estados ou às corporações da sociedade orgânica, cujos objetivos nem sempre coincidem. Inúmeros conflitos menores entre essas facções foram registrados desde o primeiro contato com o Conglomerado."
+    },
+    {
+      "type": "p",
+      "text": "O próprio Conglomerado se manteve em grande parte calado no cenário galáctico, e suas organizações costumam representar os próprios interesses, chegando até a garantir assentos no Conselho da Estrela Alfa. Isso deu origem a várias lendas urbanas sobre os planos do Conglomerado Structs e a alegações infundadas de que os sintéticos pretendem suplantar a vida orgânica no espaço do CEA."
+    }
+  ]
+}

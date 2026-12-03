@@ -1,0 +1,37 @@
+{
+  "id": "howto.energy",
+  "title": "Energia",
+  "blocks": [
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-info.png",
+      "width": 108,
+      "side": "right",
+      "text": "Todas as Estruturas precisam de **Energia** para funcionar. Se você não tiver Energia suficiente para abastecer suas Estruturas, suas forças ficarão desativadas até a diferença ser corrigida. Seu **Consumo e Fornecimento de Energia** atuais aparecem no canto superior esquerdo do HUD."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/guild-icon.png",
+      "width": 24,
+      "text": "Toda Guilda fornece Energia aos seus membros. A quantidade fornecida varia conforme a oferta, a demanda e outros fatores."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/alpha-matter.png",
+      "width": 36,
+      "text": "Jogadores podem infundir Matéria Alfa no Reator da sua Guilda para aumentar diretamente o próprio Fornecimento de Energia."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/generator.png",
+      "width": 24,
+      "text": "Jogadores também podem construir **Geradores**, que consomem Matéria Alfa para aumentar o Fornecimento de Energia."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-switch.png",
+      "width": 36,
+      "text": "Controle o consumo de Energia **desativando** Estruturas quando não estiverem em uso."
+    }
+  ]
+}

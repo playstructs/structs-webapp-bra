@@ -1,0 +1,22 @@
+{
+  "id": "codex.first-contact",
+  "title": "Primeiro contato",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Há aproximadamente 1200 anos, uma equipe de reconhecimento contratada pelo Conselho da Estrela Alfa encontrou um posto de mineração desconhecido em um mundo recém-mapeado nos limites do espaço do CEA. Sem registro de nenhuma outra expedição na área, o Conselho da Estrela designou uma equipe de fiscalização para fazer uma incursão no que acreditava ser uma operação pirata ilegal. Ao pousar, essa equipe descobriu uma colônia de mineração totalmente não tripulada, operada por uma tecnologia sofisticada de design desconhecido."
+    },
+    {
+      "type": "p",
+      "text": "Com as tensões em torno do recente desastre de mineração de Hoag chegando ao ponto de ebulição, as autoridades do CEA logo se interessaram por essa nova tecnologia, aparentemente capaz de explorar um mundo de Alfa sem uma colônia tripulada. Uma equipe de pesquisa foi enviada às pressas."
+    },
+    {
+      "type": "p",
+      "text": "Quando os cientistas tentavam desmontar e recolher essa tecnologia para estudo, foram interpelados por uma inteligência sintética que aparentemente operava o posto e que viu essa intromissão como um ato hostil. Com as autoridades do CEA acompanhando a situação de perto, estabeleceu-se um diálogo que desarmou um conflito potencialmente violento."
+    },
+    {
+      "type": "p",
+      "text": "O Conselho da Estrela Alfa agiu rapidamente para estabelecer relações diplomáticas com a recém-descoberta civilização de máquinas. Identificando-se como o Conglomerado Structs, os sintéticos se mostraram ansiosos para dialogar com os governos do Conselho, desde que recebessem permissão para minerar mundos no espaço do CEA. Por sua vez, o Conselho da Estrela Alfa via as relações com o Conglomerado como uma oportunidade essencial de evitar novos desastres como o incidente de Hoag, na esperança de prevenir uma guerra civil entre facções cada vez mais desesperadas por fontes confiáveis de Matéria Alfa."
+    }
+  ]
+}

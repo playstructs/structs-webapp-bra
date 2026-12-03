@@ -1,0 +1,14 @@
+{
+  "id": "codex.hs-5-homestead-continental-power-plant",
+  "title": "Usina Continental HS-5 Homestead",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Prima maior do Gerador de Campo MG-4, a Usina Continental HS-5 “Homestead” é um Gerador de Matéria Alfa de maior escala e mais eficiente."
+    },
+    {
+      "type": "p",
+      "text": "Normalmente, os geradores da série Homestead são instalados em mundos bem protegidos que estão sendo preparados como futuras colônias. No entanto, apesar do risco representado pelos piratas, a HS-5 às vezes é implantada no espaço de fronteira para atender a necessidades de energia especialmente exigentes."
+    }
+  ]
+}

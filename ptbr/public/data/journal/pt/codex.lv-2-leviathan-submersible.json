@@ -1,0 +1,22 @@
+{
+  "id": "codex.lv-2-leviathan-submersible",
+  "title": "Submersível LV-2 Leviathan",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Submersível LV-2 “Leviathan” é uma embarcação marítima multifuncional de segunda geração."
+    },
+    {
+      "type": "p",
+      "text": "O antecessor do Leviathan, o LV-1, foi projetado originalmente como unidade de apoio científico para plataformas de extração e refino em alto-mar. No entanto, à medida que os piratas ficavam cada vez mais hábeis em chegar à superfície planetária durante as incursões, houve um aumento correspondente na perda de valiosos equipamentos LV."
+    },
+    {
+      "type": "p",
+      "text": "Por isso, a linha LV foi recolhida e reformada como o novo LV-2 “Leviathan”. Equipada com versáteis mísseis de longo alcance VR-7 “Voidreach”, essa linha de submersíveis agora é capaz tanto de defender Bases Alfa no mar quanto de lançar ataques devastadores contra alvos em órbita."
+    },
+    {
+      "type": "p",
+      "text": "Sua construção especializada permite que esta unidade desça a profundidades catastróficas para a maioria das outras Estruturas. Assim, o Leviathan consegue se ocultar da maioria dos atacantes de longo alcance quando não está em combate ativo."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "codex.history-of-alpha-mining",
+  "title": "História da mineração de Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Devido à natureza perigosa da Matéria Alfa, as operações de mineração de Alfa têm uma história sangrenta e destrutiva em toda a galáxia. Durante gerações, o Conselho da Estrela Alfa lutou para manter relações pacíficas entre suas raças-membro, à medida que facções se envolviam em conflitos acirrados por recursos de Alfa. Inúmeros mundos foram perdidos em catastróficos acidentes de mineração ou em sabotagens deliberadas."
+    },
+    {
+      "type": "p",
+      "text": "Há aproximadamente mil anos, a política galáctica chegou ao limite quando um acidente catastrófico em uma operação conjunta de mineração liderada pelo conselho resultou na perda de todo o Sistema Hoag e em cerca de 2 bilhões de vítimas entre as raças do conselho. Esse desastre, o mais recente de uma longa série ligada à mineração, somado à chegada então recente do Conglomerado Structs ao cenário galáctico, levou à aprovação de uma legislação até hoje controversa que proíbe a colonização de mundos com depósitos de Alfa conhecidos, exigindo, na prática, que todas as operações de mineração sejam não tripuladas."
+    },
+    {
+      "type": "p",
+      "text": "Por não serem reconhecidas como formas de vida sencientes pelo Conselho Alfa, as Estruturas rapidamente se tornaram a mão de obra preferida para a mineração de Alfa em toda a galáxia, com uma eficácia muito superior à das primeiras tentativas de mineração automatizada ou remota feitas por outras raças."
+    }
+  ]
+}

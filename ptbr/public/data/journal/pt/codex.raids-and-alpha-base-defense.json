@@ -1,0 +1,34 @@
+{
+  "id": "codex.raids-and-alpha-base-defense",
+  "title": "Incursões e defesa de Bases Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Apesar dos esforços coordenados das grandes espécies do CEA para conter a pirataria interestelar, as incursões continuam sendo o preço de fazer negócios no espaço de fronteira."
+    },
+    {
+      "type": "p",
+      "text": "Embora já tenham sido feitas inúmeras tentativas de atacar diretamente a liderança pirata centralizada, tem sido difícil causar um dano real às facções de invasores, dispersas — e muitas vezes nômades. Os esforços foram frustrados também pela espionagem corporativa e política: alguns agentes aparentemente legítimos patrocinam às escondidas a ação pirata, ou chegam a realizar incursões eles mesmos com frotas sem identificação."
+    },
+    {
+      "type": "p",
+      "text": "Como resultado, a maioria dos operadores passou a se concentrar na defesa dos postos avançados e na redução de perdas. Por isso, as Bases Alfa costumam contar com várias camadas de defesa. Na linha de frente desse esforço está a onipresente frota de combate de Estruturas, composta de máquinas militares avançadas capazes de repelir a maioria das forças piratas."
+    },
+    {
+      "type": "p",
+      "text": "A segunda camada de defesa está nos depósitos de Minério — bunkers reforçados, projetados especialmente para resistir a tentativas de ruptura pelo tempo necessário para que reforços cheguem de sistemas vizinhos. Embora em teoria seja possível romper rapidamente um bunker de minério moderno com um ataque orbital, a explosão resultante corre o risco de perturbar o Minério armazenado e abrir um fenda Alfa catastrófico."
+    },
+    {
+      "type": "p",
+      "text": "Essas considerações tornaram o ataque direto aos depósitos de Minério praticamente inviável. Assim, o vetor de ataque preferido hoje é eletrônico. Piratas capazes de subverter os sistemas computadorizados de uma Base Alfa conseguem romper os depósitos sem risco de rasgos, e antes que os reforços da frota cheguem."
+    },
+    {
+      "type": "p",
+      "text": "Por isso, a última camada de defesa é a Nave de Comando ST-21 “Spearpoint” do Conglomerado Structs. Além de suas funções administrativas e de combate como nave capitânia, a Spearpoint abriga o pacote de guerra eletrônica mais sofisticado do espaço do CEA, feito sob medida para proteger operações de mineração contra intrusões eletrônicas. Na prática, uma Spearpoint em posição torna as reservas de Minério Alfa impenetráveis."
+    },
+    {
+      "type": "p",
+      "text": "Com essas defesas em vigor, toda incursão bem-sucedida exige um ataque em duas etapas: primeiro, as forças piratas precisam romper a frota de bloqueio para atacar diretamente a Spearpoint defensora. Com a Nave de Comando destruída, a Base Alfa defensora fica vulnerável à intrusão eletrônica, e as tentativas de ruptura podem começar. Nessa etapa, o sucesso ou o fracasso da incursão depende da capacidade das forças piratas de concluir a intrusão e fugir com o Minério roubado antes que os reforços cheguem."
+    }
+  ]
+}

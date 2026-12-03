@@ -1,0 +1,35 @@
+{
+  "id": "howto.planetary-defenses",
+  "title": "Defesas Planetárias",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "As **Defesas Planetárias** são os sistemas defensivos automatizados de uma Base Alfa e a última linha de defesa contra os **Invasores**. Certas Estruturas Planetárias reforçam as Defesas Planetárias, que se enfraquecem quando essas Estruturas são destruídas. Quanto mais fortes as defesas, mais tempo os Invasores levam para abrir uma **ruptura**."
+    },
+    {
+      "type": "p",
+      "text": "Uma Nave de Comando em posição reforça as Defesas Planetárias. Enquanto houver uma Nave de Comando presente, as Defesas Planetárias ficam **seguras** e não podem ser rompidas. Sem a Nave de Comando, as defesas ficam **vulneráveis** às tentativas de invasão dos Invasores. Quando a ruptura se completa, a batalha termina e os Invasores vitoriosos levam todo o **Minério Alfa** disponível."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-secure.png",
+      "width": 72,
+      "text": "Com uma Nave de Comando em posição, as Defesas Planetárias ficam **seguras** e não podem ser rompidas."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/breach-underway.png",
+      "width": 72,
+      "text": "Se a Nave de Comando for destruída ou estiver em missão, as Defesas Planetárias ficam **vulneráveis**."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defenses-vulnerable.png",
+      "width": 72,
+      "text": "Se houver invasores presentes enquanto as Defesas Planetárias estiverem vulneráveis, uma **ruptura** começa automaticamente. Uma contagem regressiva aparece, estimando o tempo que falta para a ruptura ser concluída."
+    }
+  ]
+}

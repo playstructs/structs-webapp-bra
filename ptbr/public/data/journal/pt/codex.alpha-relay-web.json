@@ -1,0 +1,26 @@
+{
+  "id": "codex.alpha-relay-web",
+  "title": "Rede de Retransmissão Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Como a demanda por Matéria Alfa supera em muito a oferta disponível, qualquer reator ou sistema de propulsão que use Matéria Alfa representa um recurso crítico e um alvo em potencial para piratas, corporações rivais ou até Estados nacionais."
+    },
+    {
+      "type": "p",
+      "text": "Por isso, os Reatores Alfa de grande porte precisam ser fortemente fortificados e defendidos por frotas militares dedicadas, o que dificulta o abastecimento de colônias espalhadas por vários planetas e sistemas. Foi para resolver isso que se criou a Rede de Retransmissão Alfa."
+    },
+    {
+      "type": "p",
+      "text": "Espalhados por todo o espaço do CEA, os Retransmissores Alfa usam, cada um, uma pequena quantidade de Matéria Alfa para criar um Campo de Distorção Espacial altamente concentrado. Quando conectados a outros nós da rede, formam filamentos de espaço altamente comprimido. Dentro desses filamentos, a energia pode ser transmitida a distâncias que de outro modo seriam impossíveis, em velocidades superiores à da luz."
+    },
+    {
+      "type": "p",
+      "text": "O resultado é uma rede de transferência de energia sem fio altamente eficiente. Por meio dela, o Mundo Capital de uma Guilda ou facção que opere um Reator Alfa bem defendido pode distribuir energia a qualquer número de mundos associados."
+    },
+    {
+      "type": "p",
+      "text": "Embora os próprios nós da rede sejam vulneráveis, a quantidade relativamente pequena de Matéria Alfa contida em cada um não é um alvo atraente para piratas, quando comparada às consequências práticas e políticas de interferir no funcionamento da rede. Como se trata de uma infraestrutura compartilhada por quase todas as facções do espaço do CEA, quem interromper o serviço corre o risco de ser visto como inimigo público de toda a comunidade galáctica."
+    }
+  ]
+}

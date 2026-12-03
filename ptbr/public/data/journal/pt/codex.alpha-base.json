@@ -1,0 +1,22 @@
+{
+  "id": "codex.alpha-base",
+  "title": "Base Alfa",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "As Bases Alfa são operações de mineração planetária estabelecidas por Estruturas e compostas por elas. Essas instalações são projetadas para minerar e refinar depósitos de Minério Alfa, transformando-os em Matéria Alfa estável para transferência para fora do planeta."
+    },
+    {
+      "type": "p",
+      "text": "Devido aos perigos inerentes ao Minério Alfa instável, é ilegal que formas de vida sencientes conduzam operações de mineração e refino de Alfa ou ocupem qualquer mundo onde tais operações estejam em andamento. Assim, as Estruturas, que não são reconhecidas como seres sencientes pelo Conselho da Estrela Alfa, são intermediárias indispensáveis."
+    },
+    {
+      "type": "p",
+      "text": "As Bases Alfa são estabelecidas pelas Naves de Comando das Estruturas, enormes naves capitais que funcionam ao mesmo tempo como superporta-naves e como fábrica em escala colonial. Cada Nave de Comando é impulsionada por um Propulsor Alfa próprio, que lhe permite transportar frotas e recursos pelas profundezas do espaço. Na chegada, as fábricas de bordo constroem Estruturas especializadas, que são enviadas à superfície do planeta em cápsulas de desembarque."
+    },
+    {
+      "type": "p",
+      "text": "Cada Base Alfa cumpre duas funções essenciais: primeiro, extrair cuidadosamente o Minério do planeta; segundo, refiná-lo em Matéria Alfa estável. Como é ilegal transportar Minério bruto em sistemas colonizados, é indispensável que todo Minério seja refinado em Matéria Alfa estável antes de poder voltar ao espaço desenvolvido."
+    }
+  ]
+}

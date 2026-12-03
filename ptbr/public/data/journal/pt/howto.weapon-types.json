@@ -1,0 +1,39 @@
+{
+  "id": "howto.weapon-types",
+  "title": "Tipos de arma",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "As armas das Estruturas são de dois tipos:"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/ballistic-weapon.png",
+      "width": 24,
+      "text": "**Armas Balísticas**"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/smart-weapon.png",
+      "width": 24,
+      "text": "**Armas Inteligentes**"
+    },
+    {
+      "type": "p",
+      "text": "Algumas Estruturas têm **Habilidades Defensivas** capazes de anular certos tipos de ataque. Fique de olho nos Tipos de Arma para evitar erros caros."
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/signal-jamming-example.png",
+      "width": 128,
+      "side": "right",
+      "text": "[[Exemplo:]] Você ataca um Encouraçado inimigo com uma **Arma Inteligente.** O Encouraçado inimigo se defende com a habilidade **Interferência de Sinal** e evita o dano."
+    }
+  ]
+}

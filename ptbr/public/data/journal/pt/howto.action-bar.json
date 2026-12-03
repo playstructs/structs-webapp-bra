@@ -1,0 +1,39 @@
+{
+  "id": "howto.action-bar",
+  "title": "Barra de Ações",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Você pode saber mais sobre um Quadrante ou uma Estrutura, e também dar ordens, pela **Barra de Ações**. Selecione um Quadrante para expandir a Barra de Ações."
+    },
+    {
+      "type": "image",
+      "src": "/img/journal/action-bar.png",
+      "width": 296,
+      "alt": "",
+      "align": "center"
+    },
+    {
+      "type": "spacer"
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/defensive-button.png",
+      "width": 44,
+      "text": "Os **Botões de Ação** permitem implantar Estruturas ou dar ordens a elas. Mantenha pressionado qualquer botão para ver informações sobre aquela ação ou habilidade."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/properties-screen.png",
+      "width": 88,
+      "side": "right",
+      "text": "A **Tela de Propriedades** mostra informações sobre uma Estrutura, como seu estado ou suas habilidades passivas. Mantenha pressionado um ícone para ver informações sobre ele."
+    },
+    {
+      "type": "icon-row",
+      "icon": "/img/journal/power-switch.png",
+      "width": 36,
+      "text": "O **Interruptor** ativa ou desativa uma Estrutura. Estruturas inativas não consomem Energia."
+    }
+  ]
+}

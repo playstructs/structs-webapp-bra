@@ -1,0 +1,18 @@
+{
+  "id": "codex.kr-3-kraken-destroyer",
+  "title": "Destróier KR-3 Kraken",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O KR-3 “Kraken” é um navio de combate marítimo da classe Destróier."
+    },
+    {
+      "type": "p",
+      "text": "Representante de uma das linhas de Estruturas de combate há mais tempo em serviço, o Kraken foi projetado para enfrentar alvos no mar e no ar com seus versáteis mísseis guiados 05-PRY."
+    },
+    {
+      "type": "p",
+      "text": "Embora não tenha os recursos de combate especializados de alguns de seus contemporâneos, é considerado uma Estrutura de combate econômica e adaptável para operações em mundos com oceanos líquidos."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "codex.cs-8-constellation-world-engine",
+  "title": "Motor Mundial CS-8 Constellation",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Motor Mundial CS-8 “Constellation” é um Gerador de Matéria Alfa projetado para atender às necessidades de colônias planetárias inteiras."
+    },
+    {
+      "type": "p",
+      "text": "Gerador de Matéria Alfa mais eficiente disponível atualmente, o CS-8 exige, ainda assim, uma infusão maior de Matéria Alfa para cobrir seus custos operacionais. Isso faz do Constellation um alvo tentador para piratas ou até para ataques terroristas de motivação política."
+    }
+  ]
+}

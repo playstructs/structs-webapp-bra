@@ -1,0 +1,18 @@
+{
+  "id": "codex.sk-4-skylight-frigate",
+  "title": "Fragata SK-4 Skylight",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A Fragata classe SK-4 “Skylight” é uma popular nave de combate de superioridade espacial, batizada em homenagem à sua característica cúpula de sensores frontal."
+    },
+    {
+      "type": "p",
+      "text": "Equipada com mísseis RPTR e um sofisticado conjunto de mira de longo alcance, a classe SK-4 é capaz de enfrentar alvos aéreos e espaciais a partir da órbita."
+    },
+    {
+      "type": "p",
+      "text": "O casco externo cor de terra e os módulos de propulsão cilíndricos da Fragata levaram alguns comentaristas da rede a lhe dar apelidos pitorescos inspirados em bebidas cafeinadas populares."
+    }
+  ]
+}

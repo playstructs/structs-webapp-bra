@@ -1,0 +1,18 @@
+{
+  "id": "codex.space-distortion-drive",
+  "title": "Propulsor de Distorção Espacial",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "O Propulsor de Distorção Espacial — conhecido popularmente como Propulsor Alfa — é o sistema de propulsão que torna possível a viagem mais rápida que a luz. Usando o Elemento Alfa, o propulsor cria um Envoltório de Distorção Espacial que comprime o espaço à frente da nave e o estica atrás dela, permitindo que a nave atravesse o espaço a muitas vezes a velocidade da luz, sem efeitos relativísticos."
+    },
+    {
+      "type": "p",
+      "text": "Para Guildas e outras facções que operam frotas no espaço do CEA, a regra de ouro é controlar rigorosamente quais naves recebem Propulsores Alfa. Embora seja tecnicamente possível equipar até uma nave de um só ocupante com um Propulsor Alfa, ela ficaria à mercê de qualquer nave maior e mais bem armada que quisesse tomar sua Matéria Alfa. Em vez disso, naves capitais e grandes porta-naves levam naves menores e caças até seus destinos."
+    },
+    {
+      "type": "p",
+      "text": "No setor privado, naves comerciais e particulares viajam apenas por rotas de transporte fortemente patrulhadas, que oferecem proteção contra piratas."
+    }
+  ]
+}
