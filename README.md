@@ -2,7 +2,7 @@
 
 The [structs-webapp](https://github.com/playstructs/structs-webapp) game client,
 in Brazilian Portuguese. structs-webapp is a git submodule (`structs-webapp/`,
-following its `objectives` branch: the Performance Review, the Journal and the ticker) and its client is built as it is: its own JavaScript,
+following its `main` branch) and its client is built as it is: its own JavaScript,
 page, styles and art, with its webpack configuration as the starting point. What
 this repository adds is the overlay in [`ptbr/`](ptbr/README.md), applied while
 webpack reads webapp's sources. Nothing in the submodule is edited, so a newer
@@ -27,7 +27,7 @@ npm run dev          # http://localhost:5181
 
 ## The Performance Review and the Journal
 
-The objectives branch looks its newer text up by key (`js/i18n/Copy.js`) and
+structs-webapp looks its newer text up by key (`js/i18n/Copy.js`) and
 reads the Journal from `/data/journal/<language>/`. The page is always in
 Portuguese (`ptbr/patches.cjs`): `ptbr/copy/` holds the keyed copy and
 `ptbr/public/data/journal/pt/` the Journal (How to Play and the Codex),
@@ -42,7 +42,7 @@ reported as stale.
 npm run update:webapp
 ```
 
-This moves the submodule to the latest `objectives`, installs its dependencies and
+This moves the submodule to the latest `main`, installs its dependencies and
 runs the audit, which lists what the update touched:
 
 | Report | Meaning | What to do |
