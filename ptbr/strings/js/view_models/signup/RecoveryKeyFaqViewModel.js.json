@@ -10,5 +10,5 @@
   ">Login From Another Device</a> option.<br>": ">Entrar por Outro Dispositivo</a>.<br>",
   "Note: this option is only available if the logged-in device has Account Management permissions.<br>": "Observação: esta opção só está disponível se o dispositivo conectado tiver a permissão Gestão de Dispositivos.<br>",
   "If you have no currently logged-in devices with Account Management permissions, you will need to use your Recovery Key to log in again.": "Se você não tiver nenhum dispositivo conectado com a permissão Gestão de Dispositivos, precisará usar sua Chave de Recuperação para entrar novamente.",
-  "<div>Your recovery key is the 12-word secret code that was given to you when you created your account.</div>": "<div>Sua Chave de Recuperação é o código secreto de 12 palavras que você recebeu ao criar sua conta.</div>"
+  "<div>Your Recovery Key is a 12-word secret code that is used to restore access to your account.</div>": "<div>Sua Chave de Recuperação é um código secreto de 12 palavras usado para recuperar o acesso à sua conta.</div>"
 }

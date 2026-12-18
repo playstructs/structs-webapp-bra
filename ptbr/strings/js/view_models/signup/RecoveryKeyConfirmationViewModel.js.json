@@ -1,10 +1,12 @@
 {
   "pageHeader.pageLabel = 'Confirm Recovery Key';": "pageHeader.pageLabel = 'Confirmar Chave de Recuperação';",
   "<div>To confirm your Recovery Key, enter each word, in order, separated by spaces.</div>": "<div>Para confirmar sua Chave de Recuperação, digite cada palavra, na ordem, separadas por espaços.</div>",
-  "<span>Confirm Recovery Key</span>": "<span>Confirmar Chave de Recuperação</span>",
-  "placeholder=\"word word word ...\"": "placeholder=\"palavra palavra palavra ...\"",
   ">Next</button>": ">Avançar</button>",
   "submitBtn.textContent = 'Signing Up...';": "submitBtn.textContent = 'Cadastrando...';",
   "submitBtn.textContent = 'Try Again';": "submitBtn.textContent = 'Tentar Novamente';",
-  "We couldn't complete your signup. The guild may be temporarily unavailable. Please try again in a moment.": "Não foi possível concluir seu cadastro. A guilda pode estar temporariamente indisponível. Tente novamente em instantes."
+  "We couldn't complete your signup. The guild may be temporarily unavailable. Please try again in a moment.": "Não foi possível concluir seu cadastro. A guilda pode estar temporariamente indisponível. Tente novamente em instantes.",
+  "'SN.Corporation'": "'VitalityDAO'",
+  "Confirm Recovery Key&nbsp;": "Confirmar Chave de Recuperação&nbsp;",
+  "data-sui-tooltip=\"Enter each word of your Recovery Key, in order, separated by spaces.\"": "data-sui-tooltip=\"Digite cada palavra da sua Chave de Recuperação, na ordem, separadas por espaços.\"",
+  "placeholder=\"Enter your Recovery Key\"": "placeholder=\"Digite sua Chave de Recuperação\""
 }

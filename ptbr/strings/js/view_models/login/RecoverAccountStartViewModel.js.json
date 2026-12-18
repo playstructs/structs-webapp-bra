@@ -5,5 +5,6 @@
   ">What is my Recovery Key?</a>": ">O que é minha Chave de Recuperação?</a>",
   "<span>Recovery Key</span>": "<span>Chave de Recuperação</span>",
   "placeholder=\"word word word ...\"": "placeholder=\"palavra palavra palavra ...\"",
-  ">Next</button>": ">Avançar</button>"
+  ">Next</button>": ">Avançar</button>",
+  "data-sui-tooltip=\"Enter all twelve words of your Recovery Key, separated by spaces.\"": "data-sui-tooltip=\"Digite as doze palavras da sua Chave de Recuperação, separadas por espaços.\""
 }

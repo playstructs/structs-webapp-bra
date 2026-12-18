@@ -8,8 +8,12 @@
   "<span class=\"sui-text-header\">Devices</span>": "<span class=\"sui-text-header\">Dispositivos</span>",
   "\">${addressCount} Devices Active</div>": "\">Dispositivos Ativos: ${addressCount}</div>",
   "<span class=\"sui-text-header\">Combat Tutorial</span>": "<span class=\"sui-text-header\">Treinamento de Combate</span>",
+  "'disabled'}>Download Player</button>": "'disabled'}>Baixar Jogador</button>",
+  "<span class=\"sui-text-header\">Recovery Key</span>": "<span class=\"sui-text-header\">Chave de Recuperação</span>",
+  ">Privacy Policy</a>": ">Privacidade</a>",
+  ">Terms of Service</a>": ">Termos</a>",
   "$keep": [
-    "PID #"
-  ],
-  "'disabled'}>Download Player</button>": "'disabled'}>Baixar Jogador</button>"
+    "PID #",
+    "Account"
+  ]
 }

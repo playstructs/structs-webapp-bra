@@ -160,6 +160,9 @@ is in `runtime/terms.json`; this page is for everything else and agrees with it.
 | Stay Logged In | Manter Sessão |
 | N/A | N/D |
 | [REDACTED] | [OCULTO] |
+| Privacy Policy / Terms of Service | Política de Privacidade / Termos de Serviço (links: Privacidade / Termos) |
+| Permanent Record | Registro Permanente |
+| Hardware License | Licença de Hardware |
 
 Struct names (the same as `runtime/terms.json`): Nave de Comando, Encouraçado,
 Caça Estelar, Fragata, Caça de Perseguição, Bombardeiro Furtivo, Interceptador

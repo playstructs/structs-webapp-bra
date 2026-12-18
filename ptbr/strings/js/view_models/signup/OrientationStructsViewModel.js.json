@@ -1,0 +1,11 @@
+{
+  "view.codexHeader = 'STRUCTS';": "view.codexHeader = 'ESTRUTURAS';",
+  "`Status: <span class=\"sui-text-destructive\">DISPUTED</span>`": "`Status: <span class=\"sui-text-destructive\">CONTESTADO</span>`",
+  "`As advanced machines, we": "`Por sermos máquinas avançadas, nós",
+  "data-sui-tooltip=\"A civilization of machines, diverse in form and function.\"": "data-sui-tooltip=\"Uma civilização de máquinas, diversas em forma e função.\"",
+  ">Structs</a>": ">Estruturas</a>",
+  "are not recognized as sentient lifeforms by the ASC, granting us sole access to Alpha-laced worlds.`": "não somos reconhecidas como formas de vida sencientes pelo Conselho da Estrela Alfa, o que nos garante acesso exclusivo aos mundos impregnados de Alfa.`",
+  "$keep": [
+    "Status:"
+  ]
+}
