@@ -17,15 +17,6 @@ const LEADERBOARD = 'templates/sector_blitz/index.html.twig';
 const ROUTES = {app_game: '/', app_sector_blitz: '/sector-blitz'};
 const BLOCK = /{%\s*block\s+(\w+)\s*%}([\s\S]*?){%\s*endblock\s*%}/g;
 
-// Google Tag Manager, high in <head> as Google asks.
-const TRACKING = `<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6BNH7WS"></script>
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-        </script>
-        `;
-
 function read(rel, stale) {
   const result = translate(rel, fs.readFileSync(path.join(UPSTREAM_SRC, rel), 'utf8'));
   result.stale.forEach(text => stale.push(`${rel} no longer contains ${JSON.stringify(text)}`));
@@ -47,7 +38,6 @@ function renderPage(indexBundle) {
   let html = read(BASE, stale)
     .replace(BLOCK, (match, name, fallback) => blocks[name] ?? fallback)
     .replace(/{{\s*asset\('js\/index\.js',\s*'webpack'\)\s*}}/g, '/' + indexBundle)
-    .replace('<title>', TRACKING + '<title>')
     .replace('</head>', '    <link rel="stylesheet" href="/ptbr/ptbr.css">\n    </head>');
 
   return {html: rendered(html), stale, dependencies: [BASE, GAME].map(rel => path.join(UPSTREAM_SRC, rel))};
@@ -80,7 +70,6 @@ function renderLeaderboard(bundle) {
       return ROUTES[route];
     })
     .replace(/{{\s*asset\('js\/sectorBlitz\.js',\s*'webpack'\)\s*}}/g, '/' + bundle)
-    .replace('<title>', TRACKING + '<title>')
     .replace('</head>', '    <link rel="stylesheet" href="/ptbr/ptbr.css">\n    </head>');
   const page = sector => rendered(template.replace(/{{\s*sector\s*\?\?\s*''\s*}}/g, sector));
   const pages = {'sector-blitz/index.html': page('')};
