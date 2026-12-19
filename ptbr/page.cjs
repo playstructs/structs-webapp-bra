@@ -59,6 +59,46 @@ function sectorIds() {
 }
 
 /**
+ * One contest's leaderboard: /sector-blitz/contest/{contest} and
+ * /sector-blitz/contest/{contest}/{sector}. That is a page per contest,
+ * which a static site can't build ahead of time, so this page is the site's
+ * 404.html: what a static host (GitHub Pages) answers with at any address it
+ * has no file for. It reads the contest and the sector from its address, as
+ * webapp's routes do, and only then starts the leaderboard. At any other
+ * address it goes to the game.
+ *
+ * @param {string} html the leaderboard page for the latest contest
+ * @param {string} bundle the built sectorBlitz entry, relative to the site root
+ * @param {string[]} sectors
+ * @return {string}
+ */
+function contestPage(html, bundle, sectors) {
+  const script = `<script src="/${bundle}"></script>`;
+  if (!html.includes(script)) {
+    throw new Error(`ptbr: leaderboard: the page no longer loads ${script}`);
+  }
+  // A contest's id, as webapp's route requires it (SectorBlitzController::CONTEST_ID).
+  const contest = '[1-9][0-9]{0,17}';
+  const start = `<script>
+            (function () {
+              var match = window.location.pathname.match(/^\\/sector-blitz\\/contest\\/(${contest})(?:\\/(${sectors.join('|')}))?\\/?$/);
+              if (!match) {
+                window.location.replace('${ROUTES.app_game}');
+                return;
+              }
+              var root = document.getElementById('public-leaderboard');
+              root.dataset.contest = match[1];
+              root.dataset.sector = match[2] || '';
+              root.dataset.homeUrl = '${ROUTES.app_sector_blitz}/contest/' + match[1];
+              var script = document.createElement('script');
+              script.src = '/${bundle}';
+              document.body.appendChild(script);
+            })();
+        </script>`;
+  return html.replace(script, () => start);
+}
+
+/**
  * @param {string} bundle the built sectorBlitz entry, relative to the site root
  * @return {{pages: Object<string, string>, stale: string[], dependencies: string[]}} html by output path
  */
@@ -69,18 +109,18 @@ function renderLeaderboard(bundle) {
       if (!(route in ROUTES)) throw new Error(`ptbr: leaderboard: unknown route ${route}`);
       return ROUTES[route];
     })
-    // These pages are the latest contest's. webapp also serves one contest at
-    // /sector-blitz/contest/{contest}, a page per contest that a static site
-    // can't list ahead of time.
+    // These pages are the latest contest's; one contest's is contestPage.
     .replace(/{{\s*contest\s*\?\?\s*''\s*}}/g, '')
     .replace(/{{\s*contest\s*\?\s*path\('app_sector_blitz_contest',\s*{contest:\s*contest}\)\s*:\s*path\('app_sector_blitz'\)\s*}}/g, ROUTES.app_sector_blitz)
     .replace(/{{\s*asset\('js\/sectorBlitz\.js',\s*'webpack'\)\s*}}/g, '/' + bundle)
     .replace('</head>', '    <link rel="stylesheet" href="/ptbr/ptbr.css">\n    </head>');
   const page = sector => rendered(template.replace(/{{\s*sector\s*\?\?\s*''\s*}}/g, sector));
   const pages = {'sector-blitz/index.html': page('')};
-  for (const id of sectorIds()) {
+  const sectors = sectorIds();
+  for (const id of sectors) {
     pages[`sector-blitz/${id}/index.html`] = page(id);
   }
+  pages['404.html'] = contestPage(page(''), bundle, sectors);
   const dependencies = [LEADERBOARD, 'js/constants/SectorBlitzConstants.js'].map(rel => path.join(UPSTREAM_SRC, rel));
   return {pages, stale, dependencies};
 }

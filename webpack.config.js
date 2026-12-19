@@ -154,6 +154,8 @@ module.exports = (env, argv) => {
     devServer: {
       port: 5181,
       static: false,
+      // As GitHub Pages does: 404.html wherever there is no file.
+      historyApiFallback: {index: '/404.html'},
       hot: false,
       liveReload: true,
       client: {overlay: {errors: true, warnings: false}},
