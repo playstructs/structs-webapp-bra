@@ -69,6 +69,11 @@ function renderLeaderboard(bundle) {
       if (!(route in ROUTES)) throw new Error(`ptbr: leaderboard: unknown route ${route}`);
       return ROUTES[route];
     })
+    // These pages are the latest contest's. webapp also serves one contest at
+    // /sector-blitz/contest/{contest}, a page per contest that a static site
+    // can't list ahead of time.
+    .replace(/{{\s*contest\s*\?\?\s*''\s*}}/g, '')
+    .replace(/{{\s*contest\s*\?\s*path\('app_sector_blitz_contest',\s*{contest:\s*contest}\)\s*:\s*path\('app_sector_blitz'\)\s*}}/g, ROUTES.app_sector_blitz)
     .replace(/{{\s*asset\('js\/sectorBlitz\.js',\s*'webpack'\)\s*}}/g, '/' + bundle)
     .replace('</head>', '    <link rel="stylesheet" href="/ptbr/ptbr.css">\n    </head>');
   const page = sector => rendered(template.replace(/{{\s*sector\s*\?\?\s*''\s*}}/g, sector));
