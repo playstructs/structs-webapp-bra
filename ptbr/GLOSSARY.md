@@ -163,6 +163,21 @@ is in `runtime/terms.json`; this page is for everything else and agrees with it.
 | Privacy Policy / Terms of Service | Política de Privacidade / Termos de Serviço (links: Privacidade / Termos) |
 | Permanent Record | Registro Permanente |
 | Hardware License | Licença de Hardware |
+| Mining Laser | Laser de Mineração |
+| Clean Room | Sala Limpa |
+| Containment Grid | Grade de Contenção (Engage → Acionar) |
+| Chemical Bath | Banho Químico |
+| Daily Reset | Reinício Diário (progress was reset → o progresso foi zerado) |
+| Extraction Menu, Extractor Menu | Menu de Extração |
+| Refinement Menu | Menu de Refino |
+| Step / Stage (of mining, refining) | Etapa / Fase |
+| Idle (Extractor, Refinery) | Parado, Parada (`Inativa` is Offline) |
+| On hold | Pausado |
+| Check back tomorrow, Return tomorrow | Volte amanhã |
+| Employee Record | Registro de Funcionário |
+| Attendance Violation | Infração de Assiduidade |
+| Vacation Time | Dias de Férias |
+| Employee Monitoring Committee | Comitê de Monitoramento de Integrantes |
 
 Struct names (the same as `runtime/terms.json`): Nave de Comando, Encouraçado,
 Caça Estelar, Fragata, Caça de Perseguição, Bombardeiro Furtivo, Interceptador

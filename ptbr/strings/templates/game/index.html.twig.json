@@ -1,12 +1,17 @@
 {
-  "{% block title %}Structs{% endblock %}": "{% block title %}estrut.net{% endblock %}",
   "alt=\"Structs logo with animated progress bar\"": "alt=\"Logo do Structs com barra de progresso animada\"",
   "<h1>Loading Assets</h1>": "<h1>Carregando Recursos</h1>",
+  "{% block title %}Play Structs: Free Open Beta of the 5X Space Strategy Game{% endblock %}": "{% block title %}Jogue Structs: beta aberto e gratuito do jogo de estratégia espacial 5X{% endblock %}",
+  "title: 'Play Structs: Free Open Beta',": "title: 'Jogue Structs: beta aberto e gratuito',",
+  "description: 'Mine Alpha Matter, raid your rivals, and form guilds with friends. No publisher can shut it down. Free open beta.',": "description: 'Minere Matéria Alfa, lance incursões contra seus rivais e forme guildas com seus amigos. Nenhuma publicadora pode tirar o jogo do ar. Beta aberto e gratuito.',",
   "$keep": [
     "{% extends 'base.html.twig' %}",
     "{% block title %}estrut.net{% endblock %}",
     "{% block body %}",
     "{% endblock %}",
-    "Structs"
+    "Structs",
+    "{% block meta %}",
+    "{{ include('_page_meta.html.twig', {",
+    "}, with_context = false) }}"
   ]
 }

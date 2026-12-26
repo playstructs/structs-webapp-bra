@@ -4,5 +4,8 @@
   "'JOURNAL',": "'DIÁRIO',",
   "'Settings'": "'Configurações'",
   "'Structs'": "'Estruturas'",
-  "Member Roster": "Lista de Membros"
+  "Member Roster": "Lista de Membros",
+  "$keep": [
+    "Fleet"
+  ]
 }

@@ -1,0 +1,10 @@
+{
+  "<span class=\"sui-text-label\">Time remaining: ${": "<span class=\"sui-text-label\">Tempo restante: ${",
+  "data-sui-tooltip=\"${tip} Daily Reset (${ProductionOffcanvas.formatResetHour(production)}).\"": "data-sui-tooltip=\"${tip} Reinício Diário (${ProductionOffcanvas.formatResetHour(production)}).\"",
+  "'Equipment on Cooldown'": "'Equipamento em tempo de espera'",
+  "'Struct will become available after'": "'A Estrutura ficará disponível após o'",
+  "'On hold: under raid'": "'Pausado: sob Incursão'",
+  "'On hold: no Ore'": "'Pausado: sem Minério'",
+  "'Step must be completed before'": "'A etapa deve ser concluída antes do'",
+  "`This ${this.menu.title} cannot be used`": "`${this.menu.title} indisponível`"
+}

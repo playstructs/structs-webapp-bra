@@ -7,7 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const webpack = require('webpack');
 const {UPSTREAM_SRC} = require('./ptbr/translate.cjs');
-const {renderPage, renderLeaderboard} = require('./ptbr/page.cjs');
+const {renderPage, renderLeaderboard, renderCrawlerFiles} = require('./ptbr/page.cjs');
 
 const upstreamConfigFile = path.join(UPSTREAM_SRC, 'webpack.config.js');
 if (!fs.existsSync(upstreamConfigFile)) {
@@ -79,6 +79,13 @@ class PtbrSitePlugin {
         compilation.contextDependencies.add(path.join(__dirname, 'ptbr/strings/templates'));
         stale.forEach(message => compilation.warnings.push(new WebpackError(`ptbr: ${message}`)));
         compilation.emitAsset('index.html', new sources.RawSource(html), {minimized: true});
+        // robots.txt and sitemap.xml, as webapp's routes answer them.
+        const crawler = renderCrawlerFiles();
+        crawler.dependencies.forEach(file => compilation.fileDependencies.add(file));
+        crawler.stale.forEach(message => compilation.warnings.push(new WebpackError(`ptbr: ${message}`)));
+        for (const [file, text] of Object.entries(crawler.files)) {
+          compilation.emitAsset(file, new sources.RawSource(text), {minimized: true});
+        }
 
         // The public Sector Blitz leaderboard, at /sector-blitz and /sector-blitz/<sector>.
         const leaderboardFiles = compilation.entrypoints.get('sectorBlitz').getFiles().filter(file => file.endsWith('.js'));
